@@ -1,2 +1,2 @@
- ![project logo](http://littlesproutspeech.com/wp-content/uploads/2015/11/Check-List-With-Red-Checkmark-Icon.jpg)<br/>
+ ![project logo](http://big.info/wp-content/uploads/2016/09/django-list-comprehensions.png)<br/>
 Welcome to the m.s-aluminium-manager-app wiki! in this wiki you will be able to view all files regarding our final project at the Software Engineering program in JCE if you have any questions please contact us by e-mail, which is available at our user profile in github
