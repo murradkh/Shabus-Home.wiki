@@ -1,2 +1,0 @@
-http://translation-blog.multilizer.com/wp-content/uploads/2011/03/book.png
-Welcome to the m.s-aluminium-manager-app wiki! in this wiki you will be able to view all files regarding our final project at the Software Engineering program in JCE if you have any questions please contact us by e-mail, which is available at our user profile in github
