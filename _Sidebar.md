@@ -8,7 +8,7 @@
   * User Manual
 
 * Documents:
-  * Project Proposal.
+  * Project Requirements.
   * Market Survey.
 
 * Project Management Board
