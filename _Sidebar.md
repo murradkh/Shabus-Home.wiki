@@ -9,8 +9,11 @@
   * Project Inception.
   * Software Requirements Specification
   * Software Design Specification
+  * User Manual
 
 * Project Management Board
+
+* Team Page.
 
 * Project Diary:
   * Entry for 25.10.2017
