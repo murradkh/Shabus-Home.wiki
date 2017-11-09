@@ -1,8 +1,8 @@
 * Home
 
 * Documents:
-  * Project Proposal.
-  * Market Survey.
+ * Project Proposal.
+ * Market Survey.
 
 * Project Details:
   * Project Idea.
