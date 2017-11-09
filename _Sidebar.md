@@ -1,16 +1,21 @@
 * Home
+
 * Documents:
   * Project Proposal.
   * Market Survey.
+
 * Project Details:
   * Project Idea.
   * Project Inception.
   * Software Requirements Specification
   * Software Design Specification
+
 * Project Management Board
+
 * Project Diary:
   * Entry for 25.10.2017
   * Entry for 8.11.2017
+
 * Iterations:
   * Iteration 0 ZFR
   * Iteration 1 MVP
