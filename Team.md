@@ -33,5 +33,4 @@ We are almost software engineers, so we work according to a professional method 
 
 ## Team Communication
 We discuss development at our [Gitter Page.](https://gitter.im/Shabus-Teminal-App/Lobby) </br>
-
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
