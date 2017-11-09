@@ -32,5 +32,5 @@ Shabus, The Cooperative Transportation Association of Jerusalem
 We are almost software engineers, so we work according to a professional method as we learn :)
 
 ## Team Communication
-We discuss development at our [Gitter Page.](https://gitter.im/Shabus-Teminal-App/Lobby)
+We discuss development at our [Gitter Page.](https://gitter.im/Shabus-Teminal-App/Lobby)</br>
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
