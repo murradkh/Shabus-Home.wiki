@@ -1,15 +1,15 @@
 * Home
 
-* Documents:
- * Project Proposal.
- * Market Survey.
-
 * Project Details:
   * Project Idea.
   * Project Inception.
   * Software Requirements Specification
   * Software Design Specification
   * User Manual
+
+* Documents:
+  * Project Proposal.
+  * Market Survey.
 
 * Project Management Board
 
