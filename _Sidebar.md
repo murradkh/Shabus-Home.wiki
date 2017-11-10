@@ -22,6 +22,7 @@
 * [Iterations:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iterations)
   * Iteration 0 ZFR
   * Iteration 1 MVP
-  * Iteration 2 Alpha
-  * Iteration 3 Beta
-  * Iteration 4 Final
+  * Iteration 2 - Functional Implementations
+  * Iteration 3 Alpha
+  * Iteration 4 Beta
+  * Iteration 5 Final
