@@ -2,13 +2,14 @@
 
 * [Project Details:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Details)
   * [Project Idea.](https://github.com/murradkh/Shabus-Teminal-App/blob/master/shabus.pdf)
-  * [Project Inception.](https://github.com/murradkh/Shabus-Teminal-App/wiki/Inception)
-  * Software Requirements Specification
-  * Software Design Specification
-  * User Manual
+  * [Project Inception.](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Inception)
+  * [Software Requirements Specification](https://github.com/murradkh/Shabus-Teminal-App/wiki/Software-Requirements-Specification)
+  * [Software Design Specification](https://github.com/murradkh/Shabus-Teminal-App/wiki/Software-Design-Specification)
+
+  * [User Manual](https://github.com/murradkh/Shabus-Teminal-App/wiki/User-Manual)
 
 * [Documents:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Documents)
-  * Project Requirements.
+  * [Project Requirements.](https://github.com/murradkh/Shabus-Teminal-App/blob/master/shabus.pdf)
   * Market Survey.
 
 * [Project Management Board](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Management-Board)
@@ -16,8 +17,8 @@
 * [Team Page.](https://github.com/murradkh/Shabus-Teminal-App/wiki/Team)
 
 * [Project Diary:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Diary)
-  * Entry for 25.10.2017
-  * Entry for 8.11.2017
+  * [Entry for 25.10.2017](https://www.my-diary.org/edit/?action=viewentry&entryid=545583066)
+  * [Entry for 8.11.2017](https://www.my-diary.org/edit/?action=editentry&entryid=545583066)
 
 * [Iterations:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iterations)
   * Iteration 0 ZFR
