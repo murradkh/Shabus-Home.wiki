@@ -21,9 +21,9 @@
   * [Entry for 8.11.2017](https://www.my-diary.org/edit/?action=editentry&entryid=545583066)
 
 * [Iterations:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iterations)
-  * Iteration 0 ZFR
-  * Iteration 1 MVP
-  * Iteration 2 - Functional Implementations
-  * Iteration 3 Alpha
-  * Iteration 4 Beta
-  * Iteration 5 Final
+  * [Iteration 0 ZFR](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration-0---ZFR)
+  * [Iteration 1 MVP](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration-1---MVP)
+  * [Iteration 2 - Functional Implementations](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration-2---Functional-Implementations)
+  * [Iteration 3 Alpha](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration-3-Alpha)
+  * [Iteration 4 Beta](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration--4-Beta)
+  * [Iteration 5 Final](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration-5-Final)
