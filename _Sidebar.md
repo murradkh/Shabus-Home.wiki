@@ -17,8 +17,8 @@
 * [Team Page.](https://github.com/murradkh/Shabus-Teminal-App/wiki/Team)
 
 * [Project Diary:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Diary)
-  * [Entry for 25.10.2017](https://www.my-diary.org/edit/?action=viewentry&entryid=545583066)
-  * [Entry for 8.11.2017](https://www.my-diary.org/edit/?action=editentry&entryid=545583066)
+  * [Entry for 25.10.2017](https://www.my-diary.org/read/e/545583066#blue)
+  * [Entry for 8.11.2017](https://www.my-diary.org/read/e/545582788#blue)
 
 * [Iterations:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iterations)
   * [Iteration 0 ZFR](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration-0---ZFR)
