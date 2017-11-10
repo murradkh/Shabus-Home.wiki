@@ -1,25 +1,25 @@
-* Home
+* [Home](https://github.com/murradkh/Shabus-Teminal-App/wiki)
 
-* Project Details:
+* [Project Details:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project Details)
   * Project Idea.
   * Project Inception.
   * Software Requirements Specification
   * Software Design Specification
   * User Manual
 
-* Documents:
+* [Documents:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Documents)
   * Project Requirements.
   * Market Survey.
 
-* Project Management Board
+* [Project Management Board](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project Managment Board)
 
 * Team Page.
 
-* Project Diary:
+* [Project Diary:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project Diary)
   * Entry for 25.10.2017
   * Entry for 8.11.2017
 
-* Iterations:
+* [Iterations:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iterations)
   * Iteration 0 ZFR
   * Iteration 1 MVP
   * Iteration 2 Alpha
