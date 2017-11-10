@@ -11,9 +11,9 @@
   * Project Requirements.
   * Market Survey.
 
-* [Project Management Board](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Managment-Board)
+* [Project Management Board](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Management-Board)
 
-* Team Page.
+* [Team Page.](https://github.com/murradkh/Shabus-Teminal-App/wiki/Team)
 
 * [Project Diary:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Diary)
   * Entry for 25.10.2017
