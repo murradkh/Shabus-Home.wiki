@@ -1,8 +1,8 @@
 * [Home](https://github.com/murradkh/Shabus-Teminal-App/wiki)
 
 * [Project Details:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Details)
-  * Project Idea.
-  * Project Inception.
+  * [Project Idea.](https://github.com/murradkh/Shabus-Teminal-App/blob/master/shabus.pdf)
+  * [Project Inception.](https://github.com/murradkh/Shabus-Teminal-App/wiki/Inception)
   * Software Requirements Specification
   * Software Design Specification
   * User Manual
