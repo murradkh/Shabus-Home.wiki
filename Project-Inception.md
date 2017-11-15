@@ -35,6 +35,7 @@ Iteration 4 : deploying a testing strategy (detailed at the bottom of the page) 
 | 5 | Communication With the Client | High | Try to catch them on a several communication channel. approaching the association location as needed.
 | 6 | Code Loss | Low | Back up all the code in external cloud such as google drive,dropbox etc..
 | 7 | Unexpected requirement change | High | developing the application in a modulure way , so it can be flixeble for changing | 
+| 8 | New Technology |low | 1.Take an online Mean course<br/>2.build prototype|  |
 ### Development
 
 
