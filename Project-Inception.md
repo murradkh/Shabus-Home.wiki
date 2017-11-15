@@ -29,7 +29,7 @@ Iteration 4 : deploying a testing strategy (detailed at the bottom of the page) 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
 | 1 | Unfamiliar development tools| High | 1. Consulting mr.Assaf and mr.Shay<br/> 2. Learning form the internet |
-| 2 | Estimations | High | 1. Try to build work plan for advance and keep up with it<br/> 2. Give up on features |
+| 2 | Estimations | High | 1. Try to build work plan for advance and keep up with it<br/>  |
 | 3 | High expectations from client | Medium |Frequent communication with the client to match his exceptions to the team abilities |
 | 4 | Unknown Hardware| Medium |1. Hybrid app<br/>2. Frequent communication with the client  |
 | 5 | Communication With the Client | High | Try to catch them on a several communication channel. approaching the association location as needed.
