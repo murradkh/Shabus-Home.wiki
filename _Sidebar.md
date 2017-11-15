@@ -1,10 +1,10 @@
 * [Home](https://github.com/murradkh/Shabus-Teminal-App/wiki)
 
 * [Project Details:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Details)
- * [Project Idea](https://github.com/murradkh/Shabus-Teminal-App/blob/master/shabus.pdf)
- * [Project Inception](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Inception)
- * [Software Requirements Specification](https://github.com/murradkh/Shabus-Teminal-App/wiki/Software-Requirements-Specification)
- * [Software Design Specification](https://github.com/murradkh/Shabus-Teminal-App/wiki/Software-Design-Specification)
+  * [Project Idea](https://github.com/murradkh/Shabus-Teminal-App/blob/master/shabus.pdf)
+  * [Project Inception](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Inception)
+  * [Software Requirements Specification](https://github.com/murradkh/Shabus-Teminal-App/wiki/Software-Requirements-Specification)
+  * [Software Design Specification](https://github.com/murradkh/Shabus-Teminal-App/wiki/Software-Design-Specification)
 
   * [User Manual](https://github.com/murradkh/Shabus-Teminal-App/wiki/User-Manual)
 
