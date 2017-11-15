@@ -2,6 +2,7 @@
 
 * [Project Details:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Details)
   * [Project Idea](https://github.com/murradkh/Shabus-Teminal-App/blob/master/shabus.pdf)
+  * [Iteration 4 Beta](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration--4-Beta)
   * [Project Inception](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Inception)
   * [Software Requirements Specification](https://github.com/murradkh/Shabus-Teminal-App/wiki/Software-Requirements-Specification)
   * [Software Design Specification](https://github.com/murradkh/Shabus-Teminal-App/wiki/Software-Design-Specification)
