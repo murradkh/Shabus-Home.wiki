@@ -1,4 +1,4 @@
-...
+
 
 
 # 1.Introduction Document Goals & Capabilities:
