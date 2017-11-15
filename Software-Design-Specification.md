@@ -56,7 +56,7 @@ The data will be extracted form the server by HTTP requests using REST API.
 * The sever must be maintained by the organization. 
 
 # 5. User Manual
-[User Manual](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/user-manual)
+[User Manual](https://github.com/murradkh/Shabus-Teminal-App/wiki/User-Manual)
 
 # 7. Initial Test Plan:
 1.Our application is hybrid application. So we will check this point by activating the application on android device and IOS device.<br/> 
