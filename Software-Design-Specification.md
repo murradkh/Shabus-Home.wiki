@@ -5,9 +5,10 @@
 ## 1.1 The purpose of this document:
 This document gives a detailed description of the different stages during the developing process.
 It provides several diagrams which discuss a different features of our application, in addition , this document will provide a detailed explanation including technical reviews of what requirements our client asked for whether its functional or non-functional , beside the risks during the developing (written in the previous document SRS).
+
 The main purpose of the design document is to simplize the software architecture and spliting it into technical methods in order to start the developing iterations. this process is done by connecting between the different layers - database, logic, users, GUI interface.
 
-## 1.2 The objectives we are expecting to full-fill considering this document:
+## 1.2 The objectives we are expecting to fullfill considering this document:
 1. Preparing us to move from the "documenting" part to the real developing part(coding and styling the screens). -Turning point of the project-
 2. Used as a reference for spliting the work between the developers.
 3. To discuss the whole structure of different layers by describing the relations between each component in our application. 
