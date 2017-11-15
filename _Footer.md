@@ -1,1 +1,1 @@
-Copyright (c) 2017 Murrad khalil, Ibrahim Abu rmaileh
+Copyright (c) 2017 Murrad khalil, Ibrahim Abu Rmaileh
