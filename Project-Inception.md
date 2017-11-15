@@ -47,10 +47,10 @@ BootStrap - used for packaging the web application and launching it as a "Moblie
 Firebase - used for deploying our application to the internet during the whole developing stage.
 Rest API<br/>
 Ionic <br/>
-Firebase - used for deploying our application to the internet during the whole developing stage.
+php-communicating with the server.
 
 ### Version Control
- The code will be synchronized all the time on our github ([repository](https://github.com/Shaileh/Shabus-Terminal-APP)) so that the group members can be updated all the time . 
+ The code will be synchronized all the time on our github ([repository](https://github.com/murradkh/Shabus-Teminal-App)) so that the group members can be updated all the time . 
  
 ### Coding Convention
 We'll be more or less strict to the coding standars of Angular which detailed [here](https://angular.io/styleguide).
