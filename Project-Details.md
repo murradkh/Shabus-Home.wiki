@@ -2,4 +2,4 @@
 * [Project Inception](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Inception)
 * [software Requirements Specification](https://github.com/murradkh/Shabus-Teminal-App/wiki/Project-Inception)
 * [Software Design Specification](https://github.com/murradkh/Shabus-Teminal-App/wiki/Software-Design-Specification) 
-* User Manual
+* [User Manual](https://github.com/murradkh/Shabus-Teminal-App/wiki/User-Manual)
