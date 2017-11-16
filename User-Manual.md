@@ -27,4 +27,4 @@ The Navigation in the app will made by the nav manu.
 
 ## Technical Support and Bugs
 
-For any problem and technical support you can contact us with the contact details at the following page: [Team Page](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/Team)
+For any problem and technical support you can contact us with the contact details at the following page: [Team Page](https://github.com/murradkh/Shabus-Teminal-App/wiki/Team)
