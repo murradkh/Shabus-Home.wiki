@@ -25,6 +25,10 @@
   * [Entry for 18.11.2017](https://www.my-diary.org/read/e/545602224/second-meeting-with-ceo-of-shabus-nadav-cohen#blue)
   * [Entry for 24.11.2017](https://www.my-diary.org/edit/?action=viewentry&entryid=545613046)
 
+* [Project Code:]()
+  * [API]()
+  * [Mobile App]()
+
 * [Iterations:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iterations)
   * [Iteration 0 ZFR](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration-0---ZFR)
   * [Iteration 1 MVP](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration-1---MVP)
