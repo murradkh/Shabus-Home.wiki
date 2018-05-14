@@ -26,8 +26,8 @@
   * [Entry for 24.11.2017](https://www.my-diary.org/edit/?action=viewentry&entryid=545613046)
 
 * [Project Code:](https://github.com/murradkh/Shabus-Home/wiki/Project-Code)
-  * [Mobile App](https://github.com/murradkh/Shabus-Mobile-App)
-  * [API](https://github.com/murradkh/Shabus-API)
+  * [Mobile App (ionic)](https://github.com/murradkh/Shabus-Mobile-App)
+  * [API (python)](https://github.com/murradkh/Shabus-API)
 
 * [Iterations:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iterations)
   * [Iteration 0 ZFR](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration-0---ZFR)
