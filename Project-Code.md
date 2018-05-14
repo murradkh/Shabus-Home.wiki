@@ -1,2 +1,2 @@
-* [Mobile App (Ionic)](https://github.com/murradkh/Shabus-Mobile-App)
+* [Mobile App (ionic)](https://github.com/murradkh/Shabus-Mobile-App)
 * [API (python)](https://github.com/murradkh/Shabus-API)
