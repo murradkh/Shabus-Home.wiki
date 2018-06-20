@@ -29,6 +29,7 @@
 * [Project Code:](https://github.com/murradkh/Shabus-Home/wiki/Project-Code)
   * [Mobile App (ionic)](https://github.com/murradkh/Shabus-Mobile-App)
   * [API (python)](https://github.com/murradkh/Shabus-API)
+  * [Web App (typescript)](https://github.com/murradkh/Shabus-webApp)
 
 * [Iterations:](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iterations)
   * [Iteration 0 ZFR](https://github.com/murradkh/Shabus-Teminal-App/wiki/Iteration-0---ZFR)
