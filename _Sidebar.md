@@ -24,7 +24,7 @@
   * [Entry for 25.10.2017](https://www.my-diary.org/read/e/545583066#blue)
   * [Entry for 8.11.2017](https://www.my-diary.org/read/e/545582788#blue)
   * [Entry for 18.11.2017](https://www.my-diary.org/read/e/545602224/second-meeting-with-ceo-of-shabus-nadav-cohen#blue)
-  * [Entry for 24.11.2017](https://www.my-diary.org/edit/?action=viewentry&entryid=545613046)
+  * [Entry for 24.11.2017](https://www.my-diary.org/read/e/545613046/third-meeting-with-ceo-of-shabus-nadav-cohen#blue)
 
 * [Project Code:](https://github.com/murradkh/Shabus-Home/wiki/Project-Code)
   * [Mobile App (ionic)](https://github.com/murradkh/Shabus-Mobile-App)
